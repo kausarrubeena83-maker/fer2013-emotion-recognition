@@ -1,0 +1,7 @@
+Model,Setting,Accuracy,MacroF1,F1_disgust,F1_fear,Precision,Recall
+EfficientNet-B0,Baseline,0.6835,0.6712,0.6827,0.5399,0.6771,0.6666
+EfficientNet-B0,ClassWeights,0.68,0.6648,0.6608,0.5356,0.6605,0.6703
+EfficientNet-B0,GAN-Aug,0.696,0.687,0.7129,0.5605,0.6981,0.6785
+ResNet50,Baseline,0.6909,0.6785,0.6935,0.5524,0.6919,0.6683
+ResNet50,ClassWeights,0.6893,0.6802,0.7075,0.546,0.6852,0.6759
+ResNet50,GAN-Aug,0.6857,0.6668,0.6528,0.5291,0.6834,0.6553
